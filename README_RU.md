@@ -3,6 +3,8 @@
 > **Учебный проект** | Power BI | DAX | Моделирование данных | UX/UI  
 > Датасет: бразильский маркетплейс Olist, 2016–2018 | 100K+ заказов
 
+![Dashboard Preview](screenshots/Sales.png)
+
 ---
 
 ## 📋 Содержание
@@ -41,6 +43,8 @@
 
 **Визуализации:** Revenue vs LY по месяцам (комбо-график), воронка продаж (Created → Approved → Shipped → Delivered), выручка по категориям (горизонтальный бар), матрица Sales Performance by Category с иерархией и YoY%, карточки New Customers и Repeat Rate с подсказкой Top 5 Products.
 
+![Sales — Подсказка: Top 5 Products](screenshots/Sales_TT.png)
+
 ---
 
 ### 2. 🚚 Logistics — Логистика
@@ -56,6 +60,10 @@
 | Late Delivery Rate | 7,73% |
 
 **Визуализации:** Top 5 штатов с опозданиями (бар), опоздания по месяцам (площадной график), карта продавцов (размер пузыря = выручка, цвет = % опозданий), диаграмма рассеяния Delivery Performance by State (Full Cycle Time × Late Delivery Rate), бар Late Delivery by Category — с переключателем метрик (AVG Freight / On-Time Rate / Total Freight). Страница детализации Logistic Detailisation с матрицей и спарклайнами.
+
+![Logistics Dashboard](screenshots/Logistics.png)
+![Logistics — Переключение метрик](screenshots/Logistics_2.png)
+![Logistics — Страница детализации](screenshots/LogisticDetalisation.png)
 
 ---
 
@@ -73,6 +81,8 @@
 
 **Визуализации:** заказы по типу оплаты по месяцам (стэкированный бар), доля типов оплаты (пончик), карта платежей по штатам (пузырьковая), таблица Payment Details с YoY% и AVG Payment.
 
+![Payments Dashboard](screenshots/Payments.png)
+
 ---
 
 ### 4. ⭐ Feedback — Отзывы
@@ -88,6 +98,9 @@
 | Comment Rate | 40,84% |
 
 **Визуализации:** тренд позитивных/негативных отзывов (линии), Review Score vs Delay Days (горизонтальный бар), распределение оценок (столбчатый), % негатива по категориям (бар) с подсказкой Top 5 Negative SubCategories, карточки Delivery Impact (On-Time 4,30 vs Late 2,24), Text Review Rate by Score (стэкированный 100% бар).
+
+![Feedback Dashboard](screenshots/Feedback.png)
+![Feedback — Подсказка: Top 5 Negative SubCategories](screenshots/Feedback_2.png)
 
 ---
 
@@ -135,6 +148,8 @@
 - `YoY %` — CALCULATE + SAMEPERIODLASTYEAR
 - `Logistics Dynamic Switch` — SWITCH по параметрической таблице для переключения метрик
 - `Dynamic Title / Dynamic Title2` — контекстно-зависимые заголовки графиков
+
+![Структура мер DAX](screenshots/Measures_example.png)
 
 ### Power Query
 - Слияние таблицы переводов категорий с таблицей продуктов (Merge Queries)

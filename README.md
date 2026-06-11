@@ -3,6 +3,8 @@
 > **Educational project** | Power BI | DAX | Data Modeling | UX/UI  
 > Dataset: Brazilian e-commerce platform Olist, 2016–2018 | 100K+ orders
 
+![Dashboard Preview](screenshots/Sales.png)
+
 ---
 
 ## 🗂 Table of Contents
@@ -41,6 +43,8 @@ Covers revenue performance, customer acquisition, conversion funnel, and categor
 
 **Visuals:** Revenue vs LY by month (combo chart), Sales Funnel (Created → Approved → Shipped → Delivered), Revenue by Category (bar), Sales Performance by Category (matrix with hierarchy + YoY%), New Customers & Repeat Rate KPI cards with tooltip drill-through to Top 5 Products.
 
+![Sales — Tooltip: Top 5 Products](screenshots/Sales_TT.png)
+
 ---
 
 ### 2. 🚚 Logistics
@@ -55,6 +59,10 @@ Covers delivery timing, geographic performance, freight costs, and late delivery
 | Late Delivery Rate | 7.73% |
 
 **Visuals:** Top 5 Late Delivery States (bar), Late Deliveries by Month (area), Seller Logistics Performance (map with bubble size = revenue, color = late delivery rate), Delivery Performance by State (scatter plot: AVG Full Cycle Time × Late Delivery Rate), Late Delivery Rate by Category (bar) — with dynamic metric switcher (AVG Freight / On-Time Rate / Total Freight). Drill-through to Logistic Detailisation page (matrix with sparklines).
+
+![Logistics Dashboard](screenshots/Logistics.png)
+![Logistics — Metric Switcher](screenshots/Logistics_2.png)
+![Logistics — Drill-through Detail](screenshots/LogisticDetalisation.png)
 
 ---
 
@@ -71,6 +79,8 @@ Covers payment method distribution, installment behavior, and geographic payment
 
 **Visuals:** Payment Orders by Month (stacked bar by type), Orders by Payment Type (donut), Total Payments by Customer State (bubble map), Payment Details table (YoY%, AVG Payment, Installments % per type).
 
+![Payments Dashboard](screenshots/Payments.png)
+
 ---
 
 ### 4. ⭐ Feedback
@@ -85,6 +95,9 @@ Covers review scores, delivery impact on satisfaction, negative review patterns,
 | Comment Rate | 40.84% |
 
 **Visuals:** Positive vs Negative Reviews Trend (line), Review Score vs Delay Days (horizontal bar), Review Score Distribution (column), Negative Reviews % by Category (bar) with tooltip Top 5 Negative SubCategories, Delivery Impact on Reviews (KPI cards: On-Time 4.30 vs Late 2.24), Text Review Rate by Score (stacked 100% bar).
+
+![Feedback Dashboard](screenshots/Feedback.png)
+![Feedback — Tooltip: Top 5 Negative SubCategories](screenshots/Feedback_2.png)
 
 ---
 
@@ -116,6 +129,8 @@ Covers review scores, delivery impact on satisfaction, negative review patterns,
 - `YoY %` — CALCULATE with SAMEPERIODLASTYEAR
 - `Logistics Dynamic Switch` — SWITCH on disconnected parameter table for metric toggling
 - `Dynamic Title / Dynamic Title2` — context-aware chart titles
+
+![DAX Measures Structure](screenshots/Measures_example.png)
 
 ### Power Query
 - Merged `product_category_name_translation` into products table (EN names)
